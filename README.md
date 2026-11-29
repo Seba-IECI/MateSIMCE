@@ -2,6 +2,8 @@
 
 Plataforma educativa de Matemática para estudiantes de II medio en Chile. Permite practicar por eje, comprender errores y rendir ensayos breves. Los resultados expresan aciertos y porcentajes; no equivalen a un puntaje oficial SIMCE.
 
+### URL: https://matesimce-2026.vercel.app/
+
 ## Funcionalidades actuales
 
 - Registro de alumnos, confirmación por correo, login y logout con Supabase Auth SSR.
