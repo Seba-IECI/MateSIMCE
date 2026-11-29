@@ -9,5 +9,6 @@ Consulta el [README principal](../README.md) para funcionalidades actuales, Node
 - `npm test` y `npm run test:node`: regresiones locales sin servicios remotos.
 - `npm run build` y `npm run start`: versión de producción.
 - [tests/README.md](tests/README.md): evidencias unitarias, integración y Cypress.
+- [DOCKER.md](DOCKER.md): ejecución de producción con Docker en Windows y Linux, variables y comprobaciones locales.
 
 Los SQL base de `supabase/schema.sql` y `seed.sql` pertenecen a un modelo anterior; no ejecutarlos sobre la base actual. El banco y las soluciones permanecen en directorios privados ignorados.
